@@ -8,7 +8,7 @@ import nicolasSanetti from '../Imagenes/NicolasSanetti-Project.jpg'
 import newConcepts from '../Imagenes/NewConcept.png'
 import laJuana from '../Imagenes/LaJuana.jpeg'
 import pañaleranano from '../Imagenes/pañaleraNano.jpeg'
-import brioLogo from '../Imagenes/brio-logo.png'
+import brioValores from '../Imagenes/BrioValores-Project.jpeg'
 import camilaGonzalez from '../Imagenes/CamilaGonzalez-Project.jpg'
 import blackStationLogo from '../Imagenes/blackstation-logo.svg'
 type ProjectType = 'catalog' | 'system' | 'web';
@@ -85,8 +85,8 @@ const projects: Project[] = [
     desc: 'Sitio empresarial para agente de bolsa (ALYC) de Rosario. Web totalmente autoadministrable: el equipo edita textos, imágenes y contenido sin tocar código. Presencia institucional a la altura del rubro financiero.',
     type: 'web',
     typeLabel: 'Web empresarial',
-    image: brioLogo,
-    enDesarrollo: true,
+    image: brioValores,
+    live: 'https://briovalores.com',
   },
   {
     title: 'Black Station',
