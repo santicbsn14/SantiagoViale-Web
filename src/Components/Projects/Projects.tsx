@@ -10,7 +10,7 @@ import laJuana from '../Imagenes/LaJuana.jpeg'
 import pañaleranano from '../Imagenes/pañaleraNano.jpeg'
 import brioValores from '../Imagenes/BrioValores-Project.jpeg'
 import camilaGonzalez from '../Imagenes/CamilaGonzalez-Project.jpg'
-import blackStationLogo from '../Imagenes/blackstation-logo.svg'
+import blackStation from '../Imagenes/BlackStation-Project.jpg'
 type ProjectType = 'catalog' | 'system' | 'web';
 
 interface Project {
@@ -93,8 +93,8 @@ const projects: Project[] = [
     desc: 'Catálogo con pedidos para un carrito de comidas. El cliente arma su pedido y elige horario de retiro; el local recibe la comanda en vivo y el ticket se imprime solo.',
     type: 'catalog',
     typeLabel: 'Catálogo + Pedidos',
-    image: blackStationLogo,
-    enDesarrollo: true,
+    image: blackStation,
+    live: 'https://black-station.onrender.com/',
   },
 ];
 
