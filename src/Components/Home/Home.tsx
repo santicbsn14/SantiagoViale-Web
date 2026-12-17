@@ -3,7 +3,7 @@ import isotipo from '../../assets/brand/isotipo-mono.svg';
 import './home.css';
 
 const HERO_STATS = [
-  { num: '7+', label: 'Proyectos entregados' },
+  { num: '9+', label: 'Proyectos entregados' },
   { num: '2', label: 'En desarrollo activo' },
   { num: '1 a 1', label: 'Trato directo' },
 ];
